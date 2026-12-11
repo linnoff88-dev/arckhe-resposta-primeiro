@@ -1,20 +1,21 @@
 <!DOCTYPE html>
 <!--
-  Guia (PT) do kit "Resposta primeiro". Versões: en/ e es/. Modelo vigente: inematds/confere-link (padrão v2, D31).
+  Guia (PT) do kit "Resposta primeiro". Versões: en/ e es/. Modelo vigente: linnoff88-dev/confere-link (padrão v2, D31).
   Fatos: confere.py e tests/ do kit; Nielsen Norman Group (F-pattern, 2006); Barbara Minto (Princípio da Pirâmide).
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resposta primeiro — A conclusão na primeira frase do seu texto</title>
-<meta name="description" content="Kit grátis do INEMA. Quem lê na internet olha mais o começo. O pedido pronto faz a sua IA reescrever o texto com a conclusão na primeira frase, e o conferidor local checa se ela ficou lá.">
+<meta name="description" content="Kit grátis do ARCKHÉ AI. Quem lê na internet olha mais o começo. O pedido pronto faz a sua IA reescrever o texto com a conclusão na primeira frase, e o conferidor local checa se ela ficou lá.">
 <meta property="og:title" content="Resposta primeiro — abra o texto pela resposta">
-<meta property="og:description" content="A conclusão na primeira frase do seu texto. Kit grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/resposta-primeiro/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/resposta-primeiro/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/resposta-primeiro/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/resposta-primeiro/guia/es/">
+<meta property="og:description" content="A conclusão na primeira frase do seu texto. Kit grátis no arckhe, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -22,18 +23,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -44,7 +45,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -58,7 +59,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -71,11 +72,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -244,7 +245,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -293,9 +294,7 @@
   <span class="marca">
     <a class="logo" href="#top">🎯 Resposta primeiro</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-resposta-primeiro" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#checagens">4 checagens</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a>
@@ -613,13 +612,13 @@ Texto:
       <button class="btn" id="copiar2" type="button" data-copia="pedidoTxt2">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt2">Leia o repositório https://github.com/inematds/resposta-primeiro (o README, o PROMPT.md e o confere.py). Me explique em linguagem simples o que é escrever com a resposta primeiro e o que o conferidor olha. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois, cada vez que eu colar um texto, reescreva seguindo as regras do PROMPT.md, sem inventar dado, rode o confere.py no texto novo e me mostre lado a lado o primeiro parágrafo antigo e o novo, explicando cada AVISO e o que mudou.</pre>
+<pre id="pedidoTxt2">Leia o repositório https://github.com/linnoff88-dev/arckhe-resposta-primeiro (o README, o PROMPT.md e o confere.py). Me explique em linguagem simples o que é escrever com a resposta primeiro e o que o conferidor olha. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois, cada vez que eu colar um texto, reescreva seguindo as regras do PROMPT.md, sem inventar dado, rode o confere.py no texto novo e me mostre lado a lado o primeiro parágrafo antigo e o novo, explicando cada AVISO e o que mudou.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Quer ver um exemplo antes?</h3><p class="mut">O <a href="https://github.com/inematds/resposta-primeiro/tree/main/exemplos" target="_blank" rel="noopener">antes e depois</a> mostra o mesmo texto nas duas ordens.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: são um pedido e um programa pequeno. Ficam guardados no GitHub, o site onde o código fica público: <a href="https://github.com/inematds/resposta-primeiro" target="_blank" rel="noopener">github.com/inematds/resposta-primeiro</a>.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, as regras do conferidor e os testes estão no <a href="https://github.com/inematds/resposta-primeiro#instala%C3%A7%C3%A3o-t%C3%A9cnica" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Quer ver um exemplo antes?</h3><p class="mut">O <a href="https://github.com/linnoff88-dev/arckhe-resposta-primeiro/tree/main/exemplos" target="_blank" rel="noopener">antes e depois</a> mostra o mesmo texto nas duas ordens.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: são um pedido e um programa pequeno. Ficam guardados no GitHub, o site onde o código fica público: <a href="https://github.com/linnoff88-dev/arckhe-resposta-primeiro" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-resposta-primeiro</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, as regras do conferidor e os testes estão no <a href="https://github.com/linnoff88-dev/arckhe-resposta-primeiro#instala%C3%A7%C3%A3o-t%C3%A9cnica" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -635,7 +634,7 @@ Texto:
     <div class="numero"><b>2006</b><span>Jakob Nielsen publicou o estudo de leitura em "F": na tela, as pessoas leem mais o começo e o lado esquerdo.</span></div>
     <div class="numero"><b>1ª frase</b><span>é onde o Princípio da Pirâmide põe a resposta: primeiro a conclusão, depois as razões. Barbara Minto criou o método quando era consultora da McKinsey.</span></div>
   </div>
-  <p class="sub" style="font-size:.93rem">Fontes: <a href="https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content-discovered/" target="_blank" rel="noopener">F-Shaped Pattern For Reading Web Content, Nielsen Norman Group (2006)</a> e <a href="https://www.barbaraminto.com/" target="_blank" rel="noopener">Barbara Minto, o Princípio da Pirâmide</a> (em inglês). A ideia do kit veio de um vídeo curto em que o convidado defende reescrever o conteúdo assim. Testes: pasta <a href="https://github.com/inematds/resposta-primeiro/tree/main/tests" target="_blank" rel="noopener">tests</a> do kit.</p>
+  <p class="sub" style="font-size:.93rem">Fontes: <a href="https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content-discovered/" target="_blank" rel="noopener">F-Shaped Pattern For Reading Web Content, Nielsen Norman Group (2006)</a> e <a href="https://www.barbaraminto.com/" target="_blank" rel="noopener">Barbara Minto, o Princípio da Pirâmide</a> (em inglês). A ideia do kit veio de um vídeo curto em que o convidado defende reescrever o conteúdo assim. Testes: pasta <a href="https://github.com/linnoff88-dev/arckhe-resposta-primeiro/tree/main/tests" target="_blank" rel="noopener">tests</a> do kit.</p>
 </div></section>
 
 <!-- ========== PERGUNTAS ========== -->
@@ -655,18 +654,18 @@ Texto:
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>Quantas pessoas param de ler antes de chegar à sua conclusão?</h2>
-  <p>O kit Resposta primeiro é grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>O kit Resposta primeiro é grátis no <a href="https://linnoff88-dev.github.io/arckhe-resposta-primeiro" target="_blank" rel="noopener">arckhe</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
-  <p class="tresv"><a href="https://github.com/inematds/resposta-primeiro/blob/main/PROMPT.md" target="_blank" rel="noopener">O pedido de reescrita</a><a href="https://github.com/inematds/resposta-primeiro/tree/main/exemplos" target="_blank" rel="noopener">O antes e depois</a><a href="https://github.com/inematds/resposta-primeiro" target="_blank" rel="noopener">O kit no GitHub</a></p>
+  <p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-resposta-primeiro/blob/main/PROMPT.md" target="_blank" rel="noopener">O pedido de reescrita</a><a href="https://github.com/linnoff88-dev/arckhe-resposta-primeiro/tree/main/exemplos" target="_blank" rel="noopener">O antes e depois</a><a href="https://github.com/linnoff88-dev/arckhe-resposta-primeiro" target="_blank" rel="noopener">O kit no GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Resposta primeiro · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/resposta-primeiro" target="_blank" rel="noopener">GitHub</a>
+    <span>Resposta primeiro · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-resposta-primeiro" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-resposta-primeiro" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

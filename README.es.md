@@ -1,6 +1,6 @@
 # Respuesta primero
 
-[![Respuesta primero: la conclusión en la primera frase de tu texto](guia/assets/banner-es.jpg)](https://inematds.github.io/resposta-primeiro/guia/es/)
+[![Respuesta primero: la conclusión en la primera frase de tu texto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,14 +12,14 @@ Respuesta primero es un kit gratuito para quienes escriben publicaciones, correo
 
 ## 📖 Guía de uso
 
-Guía completa sin detalles técnicos en **https://inematds.github.io/resposta-primeiro/guia/es/**
+Guía completa sin detalles técnicos en **https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/es/**
 
 ## Para empezar sin programar
 
 Abre Claude Code o Codex en una carpeta tuya y pega este texto.
 
 ```text
-Lee el repositorio https://github.com/inematds/resposta-primeiro (el README, PROMPT.md y confere.py). Explícame en palabras sencillas qué significa escribir con la respuesta primero y qué comprueba el programa. No instales ni cambies nada sin mi permiso. Cuando te dé permiso, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego, cada vez que pegue un texto, reescríbelo siguiendo las reglas de PROMPT.md y sin inventar datos. Ejecuta confere.py sobre el texto nuevo y muéstrame lado a lado el primer párrafo original y el nuevo. Explica cada AVISO y qué cambió. El programa de comprobación solo funciona con textos en portugués. Para otro idioma, usa solo las reglas de PROMPT.md y revisa el primer párrafo a mano.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-resposta-primeiro (el README, PROMPT.md y confere.py). Explícame en palabras sencillas qué significa escribir con la respuesta primero y qué comprueba el programa. No instales ni cambies nada sin mi permiso. Cuando te dé permiso, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego, cada vez que pegue un texto, reescríbelo siguiendo las reglas de PROMPT.md y sin inventar datos. Ejecuta confere.py sobre el texto nuevo y muéstrame lado a lado el primer párrafo original y el nuevo. Explica cada AVISO y qué cambió. El programa de comprobación solo funciona con textos en portugués. Para otro idioma, usa solo las reglas de PROMPT.md y revisa el primer párrafo a mano.
 ```
 
 ¿Solo quieres la instrucción para reescribir el texto, sin instalar nada? Pégala en tu chat de IA junto con el texto. [PROMPT.md](PROMPT.md) (en portugués).
@@ -44,7 +44,7 @@ Lee el repositorio https://github.com/inematds/resposta-primeiro (el README, PRO
 ### Descargar
 
 ```bash
-git clone https://github.com/inematds/resposta-primeiro.git
+git clone https://github.com/linnoff88-dev/arckhe-resposta-primeiro.git
 cd resposta-primeiro
 ```
 
@@ -116,4 +116,4 @@ python3 -m unittest discover -s tests -v
 - La respuesta antes de las razones. Barbara Minto creó el Principio de la Pirámide cuando trabajaba como consultora en McKinsey. [Barbara Minto](https://www.barbaraminto.com/).
 - La idea del kit surgió de un video corto en el que un invitado propone reescribir el contenido de internet con este formato. El video no está en el repositorio.
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://linnoff88-dev.github.io/arckhe-resposta-primeiro

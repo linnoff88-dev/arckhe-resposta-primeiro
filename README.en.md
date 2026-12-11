@@ -1,6 +1,6 @@
 # Answer first
 
-[![Answer first: put the conclusion in the first sentence](guia/assets/banner-en.jpg)](https://inematds.github.io/resposta-primeiro/guia/en/)
+[![Answer first: put the conclusion in the first sentence](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,14 +12,14 @@ Answer first is a free kit for writing posts, emails, reports, and presentations
 
 ## 📖 User guide
 
-[Read the full guide for non-technical users](https://inematds.github.io/resposta-primeiro/guia/en/).
+[Read the full guide for non-technical users](https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/en/).
 
 ## Get started without coding
 
 Open Claude Code or Codex in a folder of your choice and paste this prompt.
 
 ```text
-Read the repository at https://github.com/inematds/resposta-primeiro (the README, PROMPT.md, and confere.py). Explain in plain language what it means to put the answer first and what the checker looks for. Wait for my approval before installing or changing anything. Once I approve, download the kit into a folder of mine, run the tests, and show me that they passed. Then, each time I paste a text, rewrite it using the rules in PROMPT.md. Use only the facts and figures in the original. Run confere.py on the rewritten text and show me the old and new first paragraphs side by side. Explain each AVISO and what changed. The checker only works with Portuguese text. For any other language, use only the rules in PROMPT.md and check the first paragraph by hand.
+Read the repository at https://github.com/linnoff88-dev/arckhe-resposta-primeiro (the README, PROMPT.md, and confere.py). Explain in plain language what it means to put the answer first and what the checker looks for. Wait for my approval before installing or changing anything. Once I approve, download the kit into a folder of mine, run the tests, and show me that they passed. Then, each time I paste a text, rewrite it using the rules in PROMPT.md. Use only the facts and figures in the original. Run confere.py on the rewritten text and show me the old and new first paragraphs side by side. Explain each AVISO and what changed. The checker only works with Portuguese text. For any other language, use only the rules in PROMPT.md and check the first paragraph by hand.
 ```
 
 If you only want the rewrite prompt, paste it into your AI chat with your text. [PROMPT.md](PROMPT.md) (in Portuguese).
@@ -44,7 +44,7 @@ If you only want the rewrite prompt, paste it into your AI chat with your text. 
 ### Download
 
 ```bash
-git clone https://github.com/inematds/resposta-primeiro.git
+git clone https://github.com/linnoff88-dev/arckhe-resposta-primeiro.git
 cd resposta-primeiro
 ```
 
@@ -118,4 +118,4 @@ The eight cases in `tests/test_confere.py` cover a text that passes all four che
 - Barbara Minto developed the Pyramid Principle while working as a McKinsey consultant. It puts the answer before the reasons. [Barbara Minto](https://www.barbaraminto.com/)
 - The kit grew out of a short video in which a guest argued for rewriting online content in this format. The video is outside the repository.
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://linnoff88-dev.github.io/arckhe-resposta-primeiro

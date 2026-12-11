@@ -1,6 +1,6 @@
 # Resposta primeiro
 
-[![Resposta primeiro: a conclusão na primeira frase do seu texto](guia/assets/banner.jpg)](https://inematds.github.io/resposta-primeiro/guia/)
+[![Resposta primeiro: a conclusão na primeira frase do seu texto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,14 +14,14 @@ o conferidor precisa só do Python 3, sem internet e sem serviço pago.
 
 ## 📖 Guia de uso
 
-Guia completo (sem nada técnico): **https://inematds.github.io/resposta-primeiro/guia/**
+Guia completo (sem nada técnico): **https://linnoff88-dev.github.io/arckhe-resposta-primeiro/guia/**
 
 ## Para começar sem programar
 
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/resposta-primeiro (o README, o PROMPT.md e o confere.py). Me explique em linguagem simples o que é escrever com a resposta primeiro e o que o conferidor olha. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois, cada vez que eu colar um texto, reescreva seguindo as regras do PROMPT.md, sem inventar dado, rode o confere.py no texto novo e me mostre lado a lado o primeiro parágrafo antigo e o novo, explicando cada AVISO e o que mudou.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-resposta-primeiro (o README, o PROMPT.md e o confere.py). Me explique em linguagem simples o que é escrever com a resposta primeiro e o que o conferidor olha. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois, cada vez que eu colar um texto, reescreva seguindo as regras do PROMPT.md, sem inventar dado, rode o confere.py no texto novo e me mostre lado a lado o primeiro parágrafo antigo e o novo, explicando cada AVISO e o que mudou.
 ```
 
 Quer só o pedido de reescrita, sem instalar nada? Ele está no [PROMPT.md](PROMPT.md): cole no chat da sua IA com o seu texto.
@@ -46,7 +46,7 @@ Quer só o pedido de reescrita, sem instalar nada? Ele está no [PROMPT.md](PROM
 ### Baixar
 
 ```bash
-git clone https://github.com/inematds/resposta-primeiro.git
+git clone https://github.com/linnoff88-dev/arckhe-resposta-primeiro.git
 cd resposta-primeiro
 ```
 
@@ -119,4 +119,4 @@ Quem faz: 🧠 você numa sessão com a IA · ⚙️ script · 🤖 `claude -p` 
 - Resposta antes das razões: o Princípio da Pirâmide, que Barbara Minto criou quando era consultora da McKinsey ([barbaraminto.com](https://www.barbaraminto.com/)).
 - A ideia do kit veio de um vídeo curto em que o convidado defende reescrever o conteúdo da internet nesse formato. O vídeo não fica no repositório.
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://linnoff88-dev.github.io/arckhe-resposta-primeiro
